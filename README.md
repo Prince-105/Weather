@@ -1,7 +1,8 @@
-# Weather
-<img src= />
 
 ## 🌦️ Weather Application
+
+![Weather App](Images/read1.png)<br>
+![Weather App](Images/read2.png)
 
 This is a simple and responsive **Weather Application** built using **HTML, CSS, and API integration**.
 
@@ -25,7 +26,3 @@ The application allows users to search for any city and view real-time weather d
 * User enters a city name
 * The app fetches weather data from an API
 * Displays the results instantly on the screen
-
----
-
-👉 This project helped me understand **API integration, DOM manipulation, and frontend development basics**.
